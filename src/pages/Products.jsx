@@ -41,7 +41,7 @@ export default function Products() {
     if (sortBy === 'price-desc') list = [...list].sort((a, b) => b.price - a.price);
     if (sortBy === 'rating') list = [...list].sort((a, b) => b.rating - a.rating);
     return list;
-  }, [initialQuery, initialSub, selectedCategory, maxPrice, inStockOnly, sortBy]);
+  }, [products, initialQuery, initialSub, selectedCategory, maxPrice, inStockOnly, sortBy]);
 
   return (
     <>
