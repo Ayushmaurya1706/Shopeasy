@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
-  <rect width="600" height="600" fill="#fff7ed"/>
-  <circle cx="300" cy="245" r="125" fill="#f97316" opacity="0.14"/>
-  <rect x="235" y="180" width="130" height="130" rx="28" fill="#9a3412"/>
-  <text x="300" y="258" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="800" fill="#ffffff">UR</text>
-  <text x="300" y="405" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#f97316">HOODIES • DETAIL VIEW</text>
-  <text x="300" y="445" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#9a3412">UrbanLoom Pullover Fleec...</text>
-</svg>
