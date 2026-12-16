@@ -1,0 +1,22 @@
+{
+  "_client-DCHdP5uL.js": {
+    "file": "assets/client-DCHdP5uL.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/app-COsi6Pvu.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "_client-DCHdP5uL.js"
+    ],
+    "css": [
+      "assets/app-DAawJ54_.css"
+    ]
+  }
+}
